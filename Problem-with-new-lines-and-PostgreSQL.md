@@ -1,0 +1,4 @@
+When writing new lines in PostgreSQL we have to consider 2 things:
+
+* We have to escape the string when inserting or updating like this: https://stackoverflow.com/questions/935/string-literals-and-escape-characters-in-postgresql#938
+* We have to use `\r\n` because `\n` alone wasn't working, at least this is the case for us using the latest PostgreSQL version.
